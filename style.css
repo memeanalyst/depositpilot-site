@@ -244,3 +244,6 @@ table.compare .never{color:var(--green-deep);font-weight:700}
   table.compare th,table.compare td{padding:12px;font-size:13.5px}
   table.compare tbody th{width:auto}
 }
+
+/* screenshot frames: one tidy row, cropped to content */
+.shot img{aspect-ratio:4/3;object-fit:cover;object-position:top;width:100%}
