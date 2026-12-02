@@ -275,3 +275,20 @@ table.compare .never{color:var(--accent);font-weight:700}
   .foot-fine{flex-direction:column;gap:6px}
   .tl{padding-top:20px}
 }
+
+/* ---------- polish ---------- */
+html{background:var(--bg)}
+body{text-rendering:optimizeLegibility}
+section[id]{scroll-margin-top:86px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.btn:active{transform:translateY(0)}
+.shot{transition:transform .25s ease, box-shadow .25s ease}
+.shot:hover{transform:translateY(-3px)}
+.faq summary{transition:color .15s ease}
+.faq summary:hover{color:var(--accent)}
+.foot-links a,.nav-links a.nl{transition:color .15s ease}
+@media(max-width:640px){.kicker{letter-spacing:.11em;font-size:11px}}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .btn,.shot{transition:none}
+}
